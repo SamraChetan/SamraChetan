@@ -1,296 +1,364 @@
+
 <div align="center">
 
-<!-- Animated Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F2942,100:00D2FF&height=230&section=header&text=CHETAN%20SAMRA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect%20%7C%20Data%20Center%20Operations&descSize=17&descAlignY=62&animation=twinkling&font=Outfit" width="100%" alt="Chetan Samra Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B5D,100:00C2FF&height=230&section=header&text=CHETAN%20SAMRA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AZURE%20CLOUD%20%7C%20DEVOPS%20%7C%20DEVSECOPS&descSize=19&descAlignY=60&animation=fadeIn&font=Outfit" width="100%" alt="Chetan Samra - Azure Cloud and DevSecOps"/>
 
-<!-- Dual Animated Typing SVGs -->
+<br/>
+
 <a href="https://github.com/SamraChetan">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=1000&color=00D2FF&center=true&vCenter=true&width=920&lines=Senior+DevSecOps+Engineer+%26+Cloud+Solutions+Architect;13%2B+Years+IT+Experience+%7C+6%2B+Years+Cloud+%26+DevOps;Multi-Region+Azure+Landing+Zones+%7C+Zero-Trust+Security+%7C+FinOps" alt="Role Typing SVG" />
-</a>
-<br />
-<a href="https://github.com/SamraChetan">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=920&lines=Azure+Front+Door+%E2%80%A2+App+Gateway+WAF+%E2%80%A2+Azure+Firewall+%E2%80%A2+VPN+Gateway;Terraform+IaC+%E2%80%A2+Azure+DevOps+CI%2FCD+%E2%80%A2+AKS+%E2%80%A2+Bastion+%E2%80%A2+Key+Vault" alt="Architecture Focus Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00C2FF&center=true&vCenter=true&width=850&lines=Azure+Cloud+%26+DevOps+Engineer;Infrastructure+as+Code+%7C+Terraform+%7C+CI%2FCD;DevSecOps+%7C+Cloud+Security+%7C+Automation;Building+Secure%2C+Scalable+Cloud+Infrastructure" alt="Professional Introduction"/>
 </a>
 
-<br />
+<br/><br/>
 
-<!-- Experience & Contact Badges -->
-<p>
-  <img src="https://img.shields.io/badge/IT_Experience-13%2B_Years-0F2942?style=for-the-badge" alt="13+ Years IT Experience" />
-  <img src="https://img.shields.io/badge/Cloud_&_DevOps-5%2B_Years-059669?style=for-the-badge" alt="5+ Years Cloud & DevOps" />
-  <a href="mailto:samra8jan@gmail.com"><img src="https://img.shields.io/badge/Email-samra8jan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/chetansamra/"><img src="https://img.shields.io/badge/LinkedIn-chetansamra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SamraChetan&color=00D2FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+<img src="https://img.shields.io/badge/IT_Experience-13%2B_Years-123B5D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cloud_%26_DevOps-5%2B_Years-087E8B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Primary_Cloud-Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
-<!-- Quick Navigation Bar -->
-<p>
-  <a href="#-about-me"><b>About Me</b></a> •
-  <a href="#-featured-enterprise-repositories"><b>Featured Repos</b></a> •
-  <a href="#-architectural-pillars--reference-blueprint"><b>Architecture</b></a> •
-  <a href="#-core-technology-architecture--tooling-matrix"><b>Tech Matrix</b></a> •
-  <a href="#-currently-exploring"><b>Exploring</b></a> •
-  <a href="#-live-github-analytics"><b>Analytics</b></a>
-</p>
+<br/><br/>
+
+<a href="mailto:samra8jan@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/chetansamra/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/SamraChetan">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SamraChetan&style=flat-square&color=00C2FF&label=PROFILE+VIEWS" />
 
 </div>
 
-> **Executive Summary:** Senior DevSecOps Engineer & Cloud Solutions Architect with **13+ years of IT experience** (including **5+ years in Cloud & DevOps**), specializing in resilient, zero-trust **Multi-Region Azure Landing Zones (India & USA)** with **Azure Front Door**, **Application Gateway WAF**, **Azure Firewall**, **3-tier NSG-isolated compute**, **Terraform IaC**, **Azure DevOps CI/CD**, and **FinOps governance**.
-
-<!-- KPI Snapshot Strip -->
-<table width="100%">
-  <tr>
-    <td width="25%" align="center">
-      <h3>🌍 2 Active Regions</h3>
-      <sub><b>India & USA</b> Routing via Azure Front Door</sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>🧱 3-Tier VNet</h3>
-      <sub><b>Frontend • Backend • DB</b> with Subnet NSGs & ILB</sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>🔐 Zero Public SSH/RDP</h3>
-      <sub><b>Azure Bastion</b> + <b>Azure Firewall</b> + <b>Key Vault</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <h3>⚙️ 100% IaC & Policy</h3>
-      <sub><b>Terraform</b> + <b>Azure DevOps</b> + <b>Azure Policy</b></sub>
-    </td>
-  </tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
+---
 
 ## 👨‍💻 About Me
 
-I am a DevOps and Azure Cloud Solutions Architect bridging **Data Center Operations** and **Cloud-Native Engineering**. My focus lies in designing, automating, and securing multi-environment (Dev, Test, UAT, Production) enterprise Azure platforms using **Terraform**, **Azure DevOps**, and modern **DevSecOps** guardrails.
+**Azure Cloud & DevOps Engineer | DevSecOps | Infrastructure Automation**
 
-- ☁️ **Enterprise Cloud Architecture:** Multi-Region Azure Landing Zones & Hub-Spoke Network Topologies
-- ⚙️ **Infrastructure as Code (IaC):** Modular Terraform Enterprise patterns, Remote State Management & Azure Bicep
-- 🚀 **DevSecOps & CI/CD Automation:** Multi-stage Azure DevOps YAML & GitHub Actions with Checkov, TFLint, tfsec & Gitleaks
-- 🛡️ **Zero-Trust Security & Governance:** Microsoft Entra ID, RBAC, Key Vault, Defender for Cloud & Azure Policy
-- 🐳 **Containers & Orchestration:** Docker, Kubernetes & Azure Kubernetes Service (AKS)
-- 💰 **Observability & FinOps:** Azure Monitor, Log Analytics, Infracost PR estimation & automated cost optimization
+I am an IT professional with **13+ years of overall experience**, including **5+ years of hands-on experience in Cloud Engineering and DevOps**.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
+My professional journey spans IT Service Management, Data Center Operations, Azure Cloud Infrastructure, and DevOps Engineering.
 
-## 🚀 Featured Enterprise Repositories
+I specialize in building and automating secure, scalable, and reliable cloud infrastructure using Microsoft Azure, Terraform, Azure DevOps, and modern DevSecOps practices.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ <a href="https://github.com/SamraChetan/azure-multi-region-landing-zone">azure-multi-region-landing-zone</a></h3>
-      <p>Modular Terraform IaC implementing the <b>India & USA</b> 3-tier architecture with Azure Front Door, App Gateway WAF, Azure Firewall, VPN Gateway, Bastion, Key Vault, and Storage Account.</p>
-      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
-      <img src="https://img.shields.io/badge/Azure_VNet-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-      <img src="https://img.shields.io/badge/Multi--Region-059669?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/SamraChetan/azure-devsecops-iac-pipelines">azure-devsecops-iac-pipelines</a></h3>
-      <p>Reusable multi-stage Azure DevOps YAML templates covering <b>Validate</b>, <b>Security Scan (Checkov/TFLint)</b>, <b>Cost Estimation (Infracost)</b>, <b>Approval-Gated Apply</b>, and <b>Drift Detection</b>.</p>
-      <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" />
-      <img src="https://img.shields.io/badge/DevSecOps-0F766E?style=flat-square" />
-      <img src="https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗺️ <a href="https://github.com/SamraChetan/azure-multi-region-migration-blueprint">azure-multi-region-migration-blueprint</a></h3>
-      <p>Enterprise migration framework with architecture decision matrix, 3-wave execution plan, pre/during/post-migration checklists, cutover runbook, and PowerShell validation.</p>
-      <img src="https://img.shields.io/badge/Migration-0284C7?style=flat-square" />
-      <img src="https://img.shields.io/badge/Cutover_Runbook-334155?style=flat-square" />
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/SamraChetan/azure-finops-governance-automation">azure-finops-governance-automation</a></h3>
-      <p>Production-ready PowerShell & Python automation runbooks for unused Public IP cleanup, VM right-sizing, Bastion auditing, and Azure Policy guardrails.</p>
-      <img src="https://img.shields.io/badge/FinOps-059669?style=flat-square" />
-      <img src="https://img.shields.io/badge/Azure_Policy-2563EB?style=flat-square" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-</table>
+My focus is on bridging traditional infrastructure operations with cloud-native engineering through Infrastructure as Code, CI/CD automation, security governance, and operational excellence.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
+### What I Work On
 
-## 🏛️ Architectural Pillars & Reference Blueprint
+- ☁️ **Azure Cloud Architecture:** Virtual Networks, Landing Zones, Hub-Spoke, Multi-Environment Infrastructure.
+- ⚙️ **Infrastructure as Code:** Terraform, reusable modules, remote state, infrastructure provisioning and drift detection.
+- 🚀 **CI/CD Engineering:** Azure DevOps Pipelines, GitHub Actions, Jenkins and deployment automation.
+- 🛡️ **DevSecOps:** Security scanning, policy enforcement, secret management and infrastructure compliance.
+- 🐳 **Containerization:** Docker, Kubernetes and Azure Kubernetes Service (AKS).
+- 🌐 **Cloud Networking:** Application Gateway, WAF, Azure Firewall, Private Endpoints, VPN and Bastion.
+- 📊 **Monitoring & SRE:** Azure Monitor, Log Analytics, alerting, reliability and incident management.
+- 💰 **FinOps & Governance:** Resource optimization, cost monitoring, Azure Policy and infrastructure governance.
+
+---
+
+## 🏆 Featured Projects
+
+A selection of my Azure Cloud, DevOps and Infrastructure Automation portfolio projects.
 
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Global Edge & Multi-Region Resilience</h3>
-      <p>High-availability active routing across <b>India</b> and <b>USA</b> regions via <b>Azure Front Door</b> and regional <b>Application Gateway (WAF)</b> instances.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧱 Segmented 3-Tier Network & Compute</h3>
-      <p>Strict subnet isolation (<b>Frontend</b>, <b>Backend</b>, <b>Database</b>, <b>Bastion</b>) enforced by per-subnet <b>NSGs</b> and East-West <b>Internal Load Balancers</b>.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Zero-Trust Admin & Governance</h3>
-      <p>No direct internet RDP/SSH: administrators connect exclusively through <b>Azure Bastion</b>, backed by <b>Azure Firewall</b>, <b>VPN Gateway</b>, <b>Key Vault</b>, and <b>Azure Policy</b>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 DevSecOps, Observability & FinOps</h3>
-      <p>Automated Terraform CI/CD, scheduled drift detection, centralized <b>Storage Account</b> diagnostics, and continuous cost & compliance auditing.</p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ Azure Multi-Region Landing Zone
+
+<a href="https://github.com/SamraChetan/azure-multi-region-landing-zone">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Enterprise-style Azure Landing Zone reference architecture using Terraform.
+
+**Key Components**
+- Hub-Spoke Network Architecture
+- Multi-Region Infrastructure Design
+- Application Gateway WAF
+- Azure Firewall and Bastion
+- Key Vault and Private Endpoints
+- Network Security Groups
+
+`Azure` `Terraform` `Networking`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Azure DevSecOps IaC Pipelines
+
+<a href="https://github.com/SamraChetan/azure-devsecops-iac-pipelines">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Reusable CI/CD pipeline patterns for secure Terraform deployments.
+
+**Key Components**
+- Multi-Stage Azure DevOps YAML
+- Terraform Validation and Planning
+- Checkov and TFLint
+- Infracost Integration
+- Approval-Based Deployment
+- Terraform Drift Detection
+
+`Azure DevOps` `Terraform` `DevSecOps`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗺️ Azure Migration Blueprint
+
+<a href="https://github.com/SamraChetan/azure-multi-region-migration-blueprint">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Structured enterprise cloud migration planning framework.
+
+**Key Components**
+- Migration Assessment
+- Architecture Decision Matrix
+- Wave-Based Migration Strategy
+- Cutover and Rollback Runbooks
+- PowerShell Validation
+- Post-Migration Checklist
+
+`Azure Migration` `PowerShell` `Architecture`
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 Azure FinOps Governance Automation
+
+<a href="https://github.com/SamraChetan/azure-finops-governance-automation">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0078D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Automation patterns for Azure resource governance and cost optimization.
+
+**Key Components**
+- Unused Resource Identification
+- Public IP Auditing
+- VM Right-Sizing Analysis
+- Azure Policy Governance
+- Automated Reporting
+- PowerShell and Python Runbooks
+
+`FinOps` `Azure Policy` `Automation`
+
+</td>
+</tr>
 </table>
 
-### 1. Multi-Region Global Routing & Edge Security
-End-user traffic enters globally through **Azure Front Door** and is routed to regional **Application Gateway (WAF)** endpoints in **India** and **USA**, providing DDoS/OWASP protection and regional failover.
+---
 
-```mermaid
-graph TD
-    Users["Global Users"] --> AFD["Azure Front Door"]
-    AFD --> WAF_IN["Application Gateway WAF (India)"]
-    AFD --> WAF_US["Application Gateway WAF (USA)"]
-    WAF_IN --> FE_IN["India Frontend Subnet"]
-    WAF_US --> FE_US["USA Frontend Subnet"]
-```
+## 🏗️ Cloud Architecture & Engineering
 
-### 2. Network Segmentation & 3-Tier Compute Architecture
-Each region's Virtual Network enforces strict 3-tier isolation with **NSGs** on every subnet and an **Internal Load Balancer (ILB)** mediating traffic between **2x Frontend VMs** and **2x Backend VMs** before reaching the **Database VM**.
+My architecture portfolio focuses on enterprise cloud design principles, security boundaries, network segmentation, and infrastructure automation.
 
-```mermaid
-flowchart LR
-    WAF["App Gateway WAF"] --> FE["Frontend Subnet (2x VMs + NSG)"]
-    FE --> ILB["Internal Load Balancer"]
-    ILB --> BE["Backend Subnet (2x VMs + NSG)"]
-    BE --> DB["Database Subnet (Database VM + NSG)"]
-```
-
-| Tier | Subnet | Compute / Service | Security Control |
-| :--- | :--- | :--- | :--- |
-| **Web / Edge** | `Frontend Subnet` | 2x Frontend VMs | Application Gateway WAF + Subnet NSG |
-| **Application** | `Backend Subnet` | Internal Load Balancer + 2x Backend VMs | Private ILB + Subnet NSG |
-| **Data** | `Database Subnet` | Database VM | Subnet NSG (Backend-only ingress) |
-| **Management** | `Bastion Subnet` | Azure Bastion | Zero public RDP/SSH; browser-based JIT |
-
-### 3. Zero-Trust Administration, Governance & Key Management
-- **Zero-Trust Admin Access:** Administrators authenticate via **Azure Bastion** to reach Backend and Database VMs without exposing management ports.
-- **Perimeter & Hybrid Connectivity:** **Azure Firewall** inspects egress/east-west traffic in both India and USA VNets, while **VPN Gateway** provides encrypted hybrid connectivity.
-- **Secrets & Compliance:** **Azure Key Vault** stores regional secrets/certificates, **Storage Account** centralizes diagnostics/logs, and **Azure Policy** enforces organizational guardrails.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
-
-## 🛠️ Core Technology, Architecture & Tooling Matrix
-
-| Area & Domain | Stack, Architecture & Tooling |
-| :--- | :--- |
-| ☁️ **Cloud Platforms** | ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Hybrid Cloud](https://img.shields.io/badge/Hybrid%20Cloud-4A5568?style=for-the-badge&logo=cloud&logoColor=white) ![On-Prem to Cloud](https://img.shields.io/badge/On--Prem%20to%20Cloud-2D3748?style=for-the-badge) |
-| 🏛️ **Architecture** | ![Azure Landing Zones](https://img.shields.io/badge/Azure%20Landing%20Zones-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Hub-Spoke](https://img.shields.io/badge/Hub--Spoke-1E40AF?style=for-the-badge) |
-| ⚙️ **IaC & Automation** | ![Terraform Enterprise](https://img.shields.io/badge/Terraform%20Enterprise-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Reusable Modules](https://img.shields.io/badge/Reusable%20Modules-5C2D91?style=for-the-badge) 
-| 🚀 **DevSecOps & CI/CD** | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) |
-| 🐳 **Containers** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![AKS](https://img.shields.io/badge/AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) |
-| 🛡️ **Security & Compliance** | ![DevSecOps](https://img.shields.io/badge/DevSecOps-0F766E?style=for-the-badge) ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) ![RBAC](https://img.shields.io/badge/RBAC-1D4ED8?style=for-the-badge) ![Key Vault](https://img.shields.io/badge/Key%20Vault-005A9E?style=for-the-badge) ![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-005A9E?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Checkov / tfsec / TFLint](https://img.shields.io/badge/Checkov%20%2F%20tfsec%20%2F%20TFLint-312E81?style=for-the-badge) ![Gitleaks](https://img.shields.io/badge/Gitleaks-DC2626?style=for-the-badge) |
-| 🌐 **Networking & Defense** | ![VNet](https://img.shields.io/badge/VNet-0078D4?style=for-the-badge) ![NSG](https://img.shields.io/badge/NSG-2563EB?style=for-the-badge) ![Azure Firewall](https://img.shields.io/badge/Azure%20Firewall-EA580C?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Private Endpoint](https://img.shields.io/badge/Private%20Endpoint-65A30D?style=for-the-badge) ![ExpressRoute / VPN](https://img.shields.io/badge/ExpressRoute%20%2F%20VPN-0284C7?style=for-the-badge) ![Private DNS](https://img.shields.io/badge/Private%20DNS-4D7C0F?style=for-the-badge) |
-| 📊 **Observability & SRE** | ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Log Analytics](https://img.shields.io/badge/Log%20Analytics-0369A1?style=for-the-badge) ![Application Insights](https://img.shields.io/badge/Application%20Insights-D97706?style=for-the-badge) |
-| 💰 **FinOps & Governance** | ![FinOps Foundation](https://img.shields.io/badge/FinOps%20Foundation-059669?style=for-the-badge) ![Infracost PR Costing](https://img.shields.io/badge/Infracost%20PR%20Costing-0D9488?style=for-the-badge) ![Azure Policy & Initiatives](https://img.shields.io/badge/Azure%20Policy%20%26%20Initiatives-2563EB?style=for-the-badge) |
-| 🔄 **Operations & Scripting** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![ITSM (Incident/Problem/Change Managament / ITIL](https://img.shields.io/badge/ITSM%20%2F%20ITIL-334155?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Scripting](https://img.shields.io/badge/Bash%20Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,terraform,git,github,jenkins,docker,kubernetes,python,bash,powershell" alt="Skill Icons" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
-
-## 🎯 Currently Exploring
-
-- **Advanced Azure Landing Zone Architecture** & Multi-Region Active-Active Patterns
-- **Terraform Enterprise Patterns** & Policy-as-Code 
-- **AKS & Kubernetes Administration** (Service Mesh, GitOps with ArgoCD/Flux)
-- **DevSecOps Automation** & Supply Chain Security
-- **Cloud Security, Governance & FinOps** at Enterprise Scale
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="3" />
-
-## 📈 Live GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=SamraChetan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=SamraChetan&show_icons=true&theme=tokyonight&bg_color=0A1120&hide_border=true&title_color=00D2FF&icon_color=A78BFA" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SamraChetan&theme=tokyonight&background=0A1120&hide_border=true&ring=00D2FF&fire=A78BFA&currStreakLabel=00D2FF" alt="GitHub Streak" height="165" />
-
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamraChetan&layout=compact&theme=tokyonight&bg_color=0A1120&hide_border=true&title_color=00D2FF" alt="Top Languages" height="165" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamraChetan&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
-
-<br />
-
-<img src="https://raw.githubusercontent.com/SamraChetan/SamraChetan/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-
-Architecture Visual: Apni repository (azure-multi-region-landing-zone) ke andar ek clean docs/architecture.png ya assets/landing-zone-3tier.png (Draw.io, Excalidraw, ya Lucidchart se exported high-DPI PNG) add karke README.md mein ![Azure Landing Zone & 3-Tier Architecture](./assets/landing-zone-3tier.png) ke zariye embed karein. High-resolution PNG GitHub par sabse sharp aur crisp dikhta hai.
-
-Compact Summary Strip: Architecture image ke neeche sirf 3-4 short bullets rakhein—Hub VNet (Azure Firewall, Bastion, VPN Gateway), Spoke 3-Tier (App Gateway WAF -> Frontend -> Internal LB -> Backend -> Database), aur Governance (Azure Policy, Key Vault, Terraform).
-## 🏗️ Azure Landing Zone & 3-Tier Architecture Blueprint
-
-Enterprise **Hub-Spoke Azure Landing Zone** design across **India & USA** regions with centralized security/connectivity in the **Hub VNet**, strict **3-Tier workload isolation** in the **Spoke VNet**, zero public SSH/RDP via **Azure Bastion**, and **Private Endpoints** for PaaS/secrets.
+### Azure Landing Zone – Reference Architecture
 
 ```mermaid
 flowchart TB
-    subgraph Edge["🌐 Global Edge & Ingress"]
-        Users["Global Users"] --> AFD["Azure Front Door (WAF / Routing)"]
-        AFD --> AGW_IN["App Gateway WAF (India)"]
-        AFD --> AGW_US["App Gateway WAF (USA)"]
+    U["Global Users"] --> AFD["Azure Front Door"]
+
+    AFD --> WAF1["Application Gateway WAF - India"]
+    AFD --> WAF2["Application Gateway WAF - USA"]
+
+    subgraph HUB["Hub Network - Connectivity & Security"]
+        FW["Azure Firewall"]
+        BAS["Azure Bastion"]
+        VPN["VPN Gateway"]
+        KV["Key Vault"]
     end
 
-    subgraph Hub["🛡️ Hub VNet (Connectivity, Security & Mgmt)"]
-        AFW["Azure Firewall<br/>(AzureFirewallSubnet)"]
-        BASTION["Azure Bastion<br/>(AzureBastionSubnet)"]
-        VPNGW["VPN / ExpressRoute Gateway<br/>(GatewaySubnet)"]
-        KV["Azure Key Vault + Private DNS"]
+    subgraph SPOKE["Spoke Network - Workload Infrastructure"]
+        FE["Frontend Subnet"]
+        ILB["Internal Load Balancer"]
+        BE["Backend Subnet"]
+        DB["Database Subnet"]
     end
 
-    subgraph Spoke["🧱 3-Tier Workload Spoke VNet"]
-        subgraph T1["Tier 1: Web / Frontend Subnet (NSG)"]
-            FE1["Frontend VM 01"]
-            FE2["Frontend VM 02"]
-        end
+    WAF1 --> FE
+    WAF2 --> FE
+    FE --> ILB
+    ILB --> BE
+    BE --> DB
 
-        ILB["Internal Load Balancer (ILB)"]
+    SPOKE --> FW
+    BAS --> SPOKE
+    VPN --> HUB
+    KV --> SPOKE
+```
 
-        subgraph T2["Tier 2: App / Backend Subnet (NSG)"]
-            BE1["Backend VM 01"]
-            BE2["Backend VM 02"]
-        end
+### Architecture Principles
 
-        subgraph T3["Tier 3: Data / DB Subnet (NSG + Private Endpoint)"]
-            DB["Database Tier (VM / PostgreSQL Flexible)"]
-            PE["Private Endpoints (DB / Key Vault / Storage)"]
-        end
-    end
+| Domain | Design Approach |
+|---|---|
+| Global Traffic | Azure Front Door and regional ingress |
+| Network | Hub-Spoke and segmented VNets |
+| Workloads | Frontend, Backend and Database tiers |
+| Security | NSGs, Azure Firewall and WAF |
+| Administration | Azure Bastion and private access |
+| Secrets | Azure Key Vault |
+| IaC | Modular Terraform |
+| Governance | Azure Policy and RBAC |
+| Monitoring | Azure Monitor and Log Analytics |
+| Resilience | Backup, recovery and regional planning |
 
-    AGW_IN --> FE1 & FE2
-    AGW_US --> FE1 & FE2
-    FE1 & FE2 --> ILB --> BE1 & BE2
-    BE1 & BE2 --> DB
-    BE1 & BE2 --> PE
-    FE1 & FE2 & BE1 & BE2 & DB -.->|"Egress / Forced Tunnel"| AFW
-    VPNGW <-->|"Hybrid Peering"| AFW
-    BASTION -.->|"Zero-Public-IP Admin"| FE1 & FE2 & BE1 & BE2 & DB
-    PE --- KV
+---
 
+## 🛠️ Technical Skills & Technology Stack
 
-<br /><br />
-
-<h3>⚡ Automate Everything. Secure Everything. Scale Everything.</h3>
+### Cloud & Infrastructure
 
 <p>
-  <a href="https://github.com/SamraChetan"><img src="https://img.shields.io/badge/GitHub-SamraChetan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/chetansamra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:samra8jan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_Virtual_Network-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Azure_Landing_Zones-005A9E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hybrid_Cloud-334155?style=for-the-badge"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F2942,100:00D2FF&height=110&section=footer" width="100%" alt="Footer Banner" />
+### Infrastructure as Code & Automation
+
+<p>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+### DevOps & CI/CD
+
+<p>
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git- F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+### Containers & Orchestration
+
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+
+### Security & Compliance
+
+<p>
+<img src="https://img.shields.io/badge/Checkov-5B3FD1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TFLint-7B42BC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/tfsec-334155?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gitleaks-DC2626?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Azure_Key_Vault-005A9E?style=for-the-badge"/>
+</p>
+
+### Networking & Security Infrastructure
+
+<p>
+<img src="https://img.shields.io/badge/Azure_Firewall-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Application_Gateway-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Private_Endpoint-15803D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NSG-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Azure_Bastion-005A9E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VPN_Gateway-0284C7?style=for-the-badge"/>
+</p>
+
+### Monitoring, SRE & FinOps
+
+<p>
+<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Log_Analytics-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Application_Insights-D97706?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Infracost-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Azure_Policy-2563EB?style=for-the-badge"/>
+</p>
+
+### Systems & IT Operations
+
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white"/>
+<img src="https://img.shields.io/badge/ITIL-334155?style=for-the-badge"/>
+</p>
+
+---
+
+## 🎯 Currently Exploring
+
+- Advanced Azure Landing Zone Architecture
+- Terraform Enterprise Modules and Policy-as-Code
+- AKS Administration and Kubernetes Networking
+- GitOps with ArgoCD and Flux
+- DevSecOps Pipeline Security and Supply Chain Protection
+- Azure Observability and SRE Practices
+- FinOps Automation and Cloud Cost Optimization
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SamraChetan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SamraChetan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=00C2FF&include_all_commits=true" alt="GitHub Statistics"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=SamraChetan&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2FF&fire=A78BFA&currStreakLabel=00C2FF" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamraChetan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamraChetan&theme=tokyo-night&bg_color=0D1117&color=00C2FF&line=A78BFA&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Activity"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/SamraChetan/SamraChetan/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I am passionate about cloud engineering, infrastructure automation, DevSecOps, and solving complex infrastructure challenges.
+
+Always interested in sharing knowledge, collaborating on engineering projects, and discussing modern cloud architecture.
+
+<div align="center">
+
+### Automate Infrastructure. Secure Workloads. Engineer Reliability.
+
+<br/>
+
+<a href="https://github.com/SamraChetan">
+<img src="https://img.shields.io/badge/GitHub-SamraChetan-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/chetansamra/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:samra8jan@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B5D,100:00C2FF&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
