@@ -229,20 +229,9 @@ flowchart LR
 
 <img src="https://raw.githubusercontent.com/SamraChetan/SamraChetan/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
-<br /><br />
+Architecture Visual: Apni repository (azure-multi-region-landing-zone) ke andar ek clean docs/architecture.png ya assets/landing-zone-3tier.png (Draw.io, Excalidraw, ya Lucidchart se exported high-DPI PNG) add karke README.md mein ![Azure Landing Zone & 3-Tier Architecture](./assets/landing-zone-3tier.png) ke zariye embed karein. High-resolution PNG GitHub par sabse sharp aur crisp dikhta hai.
 
-<h3>⚡ Automate Everything. Secure Everything. Scale Everything.</h3>
-
-<p>
-  <a href="https://github.com/SamraChetan"><img src="https://img.shields.io/badge/GitHub-SamraChetan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/chetansamra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:samra8jan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F2942,100:00D2FF&height=110&section=footer" width="100%" alt="Footer Banner" />
-
-</div>
-
+Compact Summary Strip: Architecture image ke neeche sirf 3-4 short bullets rakhein—Hub VNet (Azure Firewall, Bastion, VPN Gateway), Spoke 3-Tier (App Gateway WAF -> Frontend -> Internal LB -> Backend -> Database), aur Governance (Azure Policy, Key Vault, Terraform).
 ## 🏗️ Azure Landing Zone & 3-Tier Architecture Blueprint
 
 Enterprise **Hub-Spoke Azure Landing Zone** design across **India & USA** regions with centralized security/connectivity in the **Hub VNet**, strict **3-Tier workload isolation** in the **Spoke VNet**, zero public SSH/RDP via **Azure Bastion**, and **Private Endpoints** for PaaS/secrets.
@@ -290,3 +279,18 @@ flowchart TB
     VPNGW <-->|"Hybrid Peering"| AFW
     BASTION -.->|"Zero-Public-IP Admin"| FE1 & FE2 & BE1 & BE2 & DB
     PE --- KV
+
+
+<br /><br />
+
+<h3>⚡ Automate Everything. Secure Everything. Scale Everything.</h3>
+
+<p>
+  <a href="https://github.com/SamraChetan"><img src="https://img.shields.io/badge/GitHub-SamraChetan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/chetansamra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:samra8jan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F2942,100:00D2FF&height=110&section=footer" width="100%" alt="Footer Banner" />
+
+</div>
