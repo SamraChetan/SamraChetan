@@ -5,7 +5,7 @@
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/SamraChetan">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=1000&color=00D2FF&center=true&vCenter=true&width=920&lines=Senior+DevSecOps+Engineer+%26+Cloud+Solutions+Architect;13%2B+Years+IT+Experience+%7C+5%2B+Years+Cloud+%26+DevOps;Multi-Region+Azure+Landing+Zones+%7C+Zero-Trust+Security+%7C+FinOps" alt="Role Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=1000&color=00D2FF&center=true&vCenter=true&width=920&lines=Senior+DevSecOps+Engineer+%26+Cloud+Solutions+Architect;13%2B+Years+IT+Experience+%7C+6%2B+Years+Cloud+%26+DevOps;Multi-Region+Azure+Landing+Zones+%7C+Zero-Trust+Security+%7C+FinOps" alt="Role Typing SVG" />
 </a>
 <br />
 <a href="https://github.com/SamraChetan">
