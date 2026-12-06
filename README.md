@@ -181,14 +181,14 @@ flowchart LR
 | :--- | :--- |
 | ☁️ **Cloud Platforms** | ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Hybrid Cloud](https://img.shields.io/badge/Hybrid%20Cloud-4A5568?style=for-the-badge&logo=cloud&logoColor=white) ![On-Prem to Cloud](https://img.shields.io/badge/On--Prem%20to%20Cloud-2D3748?style=for-the-badge) |
 | 🏛️ **Architecture** | ![Azure Landing Zones](https://img.shields.io/badge/Azure%20Landing%20Zones-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Hub-Spoke](https://img.shields.io/badge/Hub--Spoke-1E40AF?style=for-the-badge) |
-| ⚙️ **IaC & Automation** | ![Terraform Enterprise](https://img.shields.io/badge/Terraform%20Enterprise-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Reusable Modules](https://img.shields.io/badge/Reusable%20Modules-5C2D91?style=for-the-badge) ![Azure Bicep]
+| ⚙️ **IaC & Automation** | ![Terraform Enterprise](https://img.shields.io/badge/Terraform%20Enterprise-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Reusable Modules](https://img.shields.io/badge/Reusable%20Modules-5C2D91?style=for-the-badge) 
 | 🚀 **DevSecOps & CI/CD** | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) |
 | 🐳 **Containers** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![AKS](https://img.shields.io/badge/AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) |
 | 🛡️ **Security & Compliance** | ![DevSecOps](https://img.shields.io/badge/DevSecOps-0F766E?style=for-the-badge) ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) ![RBAC](https://img.shields.io/badge/RBAC-1D4ED8?style=for-the-badge) ![Key Vault](https://img.shields.io/badge/Key%20Vault-005A9E?style=for-the-badge) ![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-005A9E?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Checkov / tfsec / TFLint](https://img.shields.io/badge/Checkov%20%2F%20tfsec%20%2F%20TFLint-312E81?style=for-the-badge) ![Gitleaks](https://img.shields.io/badge/Gitleaks-DC2626?style=for-the-badge) |
 | 🌐 **Networking & Defense** | ![VNet](https://img.shields.io/badge/VNet-0078D4?style=for-the-badge) ![NSG](https://img.shields.io/badge/NSG-2563EB?style=for-the-badge) ![Azure Firewall](https://img.shields.io/badge/Azure%20Firewall-EA580C?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Private Endpoint](https://img.shields.io/badge/Private%20Endpoint-65A30D?style=for-the-badge) ![ExpressRoute / VPN](https://img.shields.io/badge/ExpressRoute%20%2F%20VPN-0284C7?style=for-the-badge) ![Private DNS](https://img.shields.io/badge/Private%20DNS-4D7C0F?style=for-the-badge) |
 | 📊 **Observability & SRE** | ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Log Analytics](https://img.shields.io/badge/Log%20Analytics-0369A1?style=for-the-badge) ![Application Insights](https://img.shields.io/badge/Application%20Insights-D97706?style=for-the-badge) |
 | 💰 **FinOps & Governance** | ![FinOps Foundation](https://img.shields.io/badge/FinOps%20Foundation-059669?style=for-the-badge) ![Infracost PR Costing](https://img.shields.io/badge/Infracost%20PR%20Costing-0D9488?style=for-the-badge) ![Azure Policy & Initiatives](https://img.shields.io/badge/Azure%20Policy%20%26%20Initiatives-2563EB?style=for-the-badge) |
-| 🔄 **Operations & Scripting** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![ITSM / ITIL](https://img.shields.io/badge/ITSM%20%2F%20ITIL-334155?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Scripting](https://img.shields.io/badge/Bash%20Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+| 🔄 **Operations & Scripting** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![ITSM (Incident/Problem/Change Managament / ITIL](https://img.shields.io/badge/ITSM%20%2F%20ITIL-334155?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Scripting](https://img.shields.io/badge/Bash%20Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=azure,terraform,git,github,jenkins,docker,kubernetes,python,bash,powershell" alt="Skill Icons" />
@@ -199,7 +199,7 @@ flowchart LR
 ## 🎯 Currently Exploring
 
 - **Advanced Azure Landing Zone Architecture** & Multi-Region Active-Active Patterns
-- **Terraform Enterprise Patterns** & Policy-as-Code (OPA / Sentinel)
+- **Terraform Enterprise Patterns** & Policy-as-Code 
 - **AKS & Kubernetes Administration** (Service Mesh, GitOps with ArgoCD/Flux)
 - **DevSecOps Automation** & Supply Chain Security
 - **Cloud Security, Governance & FinOps** at Enterprise Scale
@@ -242,3 +242,51 @@ flowchart LR
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F2942,100:00D2FF&height=110&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
+
+## 🏗️ Azure Landing Zone & 3-Tier Architecture Blueprint
+
+Enterprise **Hub-Spoke Azure Landing Zone** design across **India & USA** regions with centralized security/connectivity in the **Hub VNet**, strict **3-Tier workload isolation** in the **Spoke VNet**, zero public SSH/RDP via **Azure Bastion**, and **Private Endpoints** for PaaS/secrets.
+
+```mermaid
+flowchart TB
+    subgraph Edge["🌐 Global Edge & Ingress"]
+        Users["Global Users"] --> AFD["Azure Front Door (WAF / Routing)"]
+        AFD --> AGW_IN["App Gateway WAF (India)"]
+        AFD --> AGW_US["App Gateway WAF (USA)"]
+    end
+
+    subgraph Hub["🛡️ Hub VNet (Connectivity, Security & Mgmt)"]
+        AFW["Azure Firewall<br/>(AzureFirewallSubnet)"]
+        BASTION["Azure Bastion<br/>(AzureBastionSubnet)"]
+        VPNGW["VPN / ExpressRoute Gateway<br/>(GatewaySubnet)"]
+        KV["Azure Key Vault + Private DNS"]
+    end
+
+    subgraph Spoke["🧱 3-Tier Workload Spoke VNet"]
+        subgraph T1["Tier 1: Web / Frontend Subnet (NSG)"]
+            FE1["Frontend VM 01"]
+            FE2["Frontend VM 02"]
+        end
+
+        ILB["Internal Load Balancer (ILB)"]
+
+        subgraph T2["Tier 2: App / Backend Subnet (NSG)"]
+            BE1["Backend VM 01"]
+            BE2["Backend VM 02"]
+        end
+
+        subgraph T3["Tier 3: Data / DB Subnet (NSG + Private Endpoint)"]
+            DB["Database Tier (VM / PostgreSQL Flexible)"]
+            PE["Private Endpoints (DB / Key Vault / Storage)"]
+        end
+    end
+
+    AGW_IN --> FE1 & FE2
+    AGW_US --> FE1 & FE2
+    FE1 & FE2 --> ILB --> BE1 & BE2
+    BE1 & BE2 --> DB
+    BE1 & BE2 --> PE
+    FE1 & FE2 & BE1 & BE2 & DB -.->|"Egress / Forced Tunnel"| AFW
+    VPNGW <-->|"Hybrid Peering"| AFW
+    BASTION -.->|"Zero-Public-IP Admin"| FE1 & FE2 & BE1 & BE2 & DB
+    PE --- KV
